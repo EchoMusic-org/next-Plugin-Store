@@ -4,6 +4,10 @@
     {
       "id": "tingfm-radio",
       "repo": "https://github.com/EchoMusic-org/next-tingfm-radio"
+    },
+    {
+      "id": "lyrics-bridge",
+      "repo": "https://github.com/EchoMusic-org/next-Lyrics-bridge"
     }
   ]
 }
